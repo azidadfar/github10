@@ -1,0 +1,84 @@
+*{
+    box-sizing: border-box;
+}
+.flex-container{
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 30px;
+    text-align: center;
+}
+.flex-item-left{
+    background-color: #f1f1f1;
+    padding: 10px;
+    flex: 50%;
+}
+.flex-item-right {
+    background-color: dodgerblue;
+    padding: 10px;
+    flex: 50%;
+}
+@media (max-width: 800px) {
+ .flex-item-left,.flex-item-right{
+     flex: 100%;
+ }
+}
+.header{
+ color: #ffffff;
+    padding: 15px;
+    background-color: #9933cc;
+}
+.menu{
+width: 25%;
+    float: left;
+    padding: 15px;
+
+}
+.menu ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.menu li:hover{
+    background-color: #0099cc;
+}
+.menu li{
+background-color: #33b5e5;
+    padding: 8px;
+    color: #ffffff;
+    margin-bottom: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12),0 1px 2px rgba(0,0,0,0.24);
+}
+.main {
+    width: 75%;
+    float: left;
+    padding: 15px;
+
+}
+.example {
+    padding: 20px;
+    color: white;
+}
+@media only screen and (max-width: 600px) {
+    .example {background: red;}
+}
+@media only screen and (min-width: 600px) {
+    .example {background: green;}
+}
+@media only screen and (min-width: 768px) {
+    .example {background: blue;}
+}
+@media only screen and (min-width: 992px) {
+    .example {background: orange;}
+}
+@media only screen and (min-width: 1200px) {
+    .example {background: pink;}
+}
+div.example1 {
+    background-color: yellow;
+    padding: 20px;
+}
+@media screen and (max-width: 600px) {
+    div.example1 {
+        display: none;
+    }
+}
